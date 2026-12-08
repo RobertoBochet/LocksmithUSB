@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
 
     container:
-      image: quay.io/podman/stable:v6.2.1@sha256:1e0371fee6f525d3cc961036a1b5bfe664a2932218aebc461f8264004f7a6896
+      image: quay.io/podman/stable:v6.2.1@sha256:59580634d8b5e22e47b01d75bf435756303d9ceb8d084d1286ad02e94b2701da
       options: --privileged
 
     permissions:
