@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
 
     container:
-      image: quay.io/podman/stable:v6.2.1@sha256:5053a614b9c12f180179fc719170d03981f412f58b022205c422dd5a2ea4b63e
+      image: quay.io/podman/stable:v6.2.1@sha256:0fd7ee6e169230c00b7e10ef26f3dd074c0a91c8e71667128e4bcae29296c870
       options: --privileged
 
     steps:
